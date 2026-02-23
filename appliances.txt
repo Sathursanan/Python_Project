@@ -1,0 +1,9 @@
+1,LED TV,120,4,Living Room
+2,Refrigerator,150,24,Kitchen
+3,Microwave,1100,0.3,Kitchen
+4,Laptop,65,6,Bedroom
+5,Air Conditioner,1500,8,Bedroom
+
+
+
+//id, name, wattage, hours_per_day, room

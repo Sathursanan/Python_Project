@@ -1,0 +1,7 @@
+Monthly Forecast (Cost by Room)
+----------------------------------------
+Room                     Expected $/month
+----------------------------------------
+Bedroom                            44.60
+Kitchen                            14.15
+Living Room                         1.73

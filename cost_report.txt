@@ -1,0 +1,13 @@
+Price per kWh: 0.1200
+--------------------------------------------------------------------------------
+ID    Device              Room              kWh/day     $/month
+--------------------------------------------------------------------------------
+1     LED TV              Living Room          0.48        1.73
+2     Refrigerator        Kitchen              3.60       12.96
+3     Microwave           Kitchen              0.33        1.19
+4     Laptop              Bedroom              0.39        1.40
+5     Air Conditioner     Bedroom             12.00       43.20
+--------------------------------------------------------------------------------
+TOTAL daily cost:   $2.02
+TOTAL weekly cost:  $14.11
+TOTAL monthly cost: $60.48
